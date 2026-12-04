@@ -19,6 +19,8 @@ services:
     volumes:
       - shows-db:/app/storage
     restart: unless-stopped
+    labels:
+      dev.dozzle.url: https://sweetsideband.com
 
 volumes:
   shows-db:
