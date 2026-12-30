@@ -11,7 +11,7 @@
   "dependencies": {
     "better-sqlite3": "13.0.3",
     "lucide-react": "1.47.0",
-    "next": "16.5.2",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "sharp": "0.35.5"
@@ -24,14 +24,14 @@
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.6.1",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "postcss": "8.5.28",
     "tailwindcss": "4.3.3",
     "typescript": "6.0.3"
   },
   "allowScripts": {
     "better-sqlite3@13.0.3": true,
-    "sharp@0.35.4": true,
+    "sharp@0.35.5": true,
     "unrs-resolver@1.12.2": true
   }
 }
